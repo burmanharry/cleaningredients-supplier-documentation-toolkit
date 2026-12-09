@@ -1,0 +1,3 @@
+supplier,ingredient_grade,lot_id,dates,lab_signoff,identity_assay,methods_units,criteria_results,followup
+Illustrative A,documented,documented,documented,unclear,documented,missing,unclear,not reviewed
+Illustrative B,documented,unclear,documented,documented,not reviewed,documented,missing,not reviewed
